@@ -1,0 +1,1 @@
+All you have to do is download the lua binary at [here](https://github.com/rjpcomputing/luaforwindows/releases/download/v5.1.5-52/LuaForWindows_v5.1.5-52.exe), then double click the script, there should be a command prompt window appearing with the hello world, if not, then the internet surely has a guide on how to run lua scripts on windows
